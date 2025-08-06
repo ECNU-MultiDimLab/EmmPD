@@ -3,7 +3,7 @@
 Efficient Multi-Slide Visual-Language Feature Fusion for Placental Disease Classification, **ACM MM'25**\
 *Hang Guo, Qing Zhang, Zixuan Gao, Siyuan Yang, Shulin Peng, Xiang Tao, Ting Yu, Yan Wang, Qingli Li*
 
-[[ArXiv]]()
+[[ArXiv]](https://arxiv.org/abs/2508.03277)
 
 ![Methodology of EmmPD](pics/framework.png)
 
@@ -63,3 +63,4 @@ If you find our work useful in your research, please consider citing our paper a
   year={2025}
 }
 ```
+
